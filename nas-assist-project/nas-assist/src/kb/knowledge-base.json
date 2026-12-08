@@ -1,0 +1,325 @@
+{
+  "_readme": "Fill in ONLY approved information. The agent answers strictly from this file. Entries with an empty answer_en are ignored. Keep the Arabic (and Urdu) answers reviewed by a fluent speaker. Run: npm run kb:check",
+  "institute": {
+    "name": "NAS International College of London (Pakistan Campus)",
+    "address": "",
+    "phone": "",
+    "whatsapp": "",
+    "email": "",
+    "website": "",
+    "office_hours": "",
+    "social_links": ""
+  },
+  "courses": [
+    {
+      "name": "",
+      "duration": "",
+      "fees": "",
+      "timings": "",
+      "requirements": "",
+      "notes": ""
+    }
+  ],
+  "faq": [
+    {
+      "id": 1,
+      "category": "fees",
+      "question": "What are the course fees?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 2,
+      "category": "fees",
+      "question": "What payment methods or instalment plans are available?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "sometimes"
+    },
+    {
+      "id": 3,
+      "category": "fees",
+      "question": "Is there a registration or admission fee?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 4,
+      "category": "duration",
+      "question": "How long is the course?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 5,
+      "category": "courses",
+      "question": "What courses do you offer?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 6,
+      "category": "timings",
+      "question": "What are the class timings?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 7,
+      "category": "mode",
+      "question": "Are classes online or on-campus?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 8,
+      "category": "location",
+      "question": "Where is the institute located?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 9,
+      "category": "contact",
+      "question": "What are your office hours and how can I contact you?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 10,
+      "category": "admission",
+      "question": "How do I apply?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "sometimes"
+    },
+    {
+      "id": 11,
+      "category": "admission",
+      "question": "What documents are required for admission?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 12,
+      "category": "requirements",
+      "question": "What is the minimum age or qualification required?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 13,
+      "category": "admission",
+      "question": "Is there an entry test or interview?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "sometimes"
+    },
+    {
+      "id": 14,
+      "category": "admission",
+      "question": "When does the next batch start?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "sometimes"
+    },
+    {
+      "id": 15,
+      "category": "certificates",
+      "question": "Will I receive a certificate?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 16,
+      "category": "certificates",
+      "question": "Is the certificate internationally recognised?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "sometimes"
+    },
+    {
+      "id": 17,
+      "category": "scholarships",
+      "question": "Are there scholarships or discounts?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "sometimes"
+    },
+    {
+      "id": 18,
+      "category": "trial",
+      "question": "Is a trial class available?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "sometimes"
+    },
+    {
+      "id": 19,
+      "category": "holidays",
+      "question": "What are the holidays and term breaks?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 20,
+      "category": "contact",
+      "question": "Can I speak to a counsellor or a person?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "yes"
+    },
+    {
+      "id": 21,
+      "category": "timings",
+      "question": "Do you offer weekend or evening classes?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 22,
+      "category": "classes",
+      "question": "What is the class size?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 23,
+      "category": "requirements",
+      "question": "Can working professionals join?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 24,
+      "category": "international",
+      "question": "Do you support students from Kuwait or other countries?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "sometimes"
+    },
+    {
+      "id": 25,
+      "category": "fees",
+      "question": "What is the refund policy if I withdraw?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "sometimes"
+    },
+    {
+      "id": 26,
+      "category": "classes",
+      "question": "What is the medium of instruction?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 27,
+      "category": "classes",
+      "question": "Is study material included in the fee?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 28,
+      "category": "career",
+      "question": "Do you provide career guidance or job support?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 29,
+      "category": "parents",
+      "question": "Can parents visit or receive progress reports?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    },
+    {
+      "id": 30,
+      "category": "facilities",
+      "question": "Is hostel or transport available?",
+      "answer_en": "",
+      "answer_ar": "",
+      "answer_ur": "",
+      "link": "",
+      "handover": "no"
+    }
+  ]
+}

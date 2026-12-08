@@ -1,0 +1,26 @@
+{
+  "name": "nas-assist",
+  "version": "1.0.0",
+  "description": "NAS Assist: multilingual AI auto-response agent for NAS International College of London (Pakistan Campus)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "chat": "node scripts/chat-cli.js",
+    "kb:check": "node scripts/kb-check.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "better-sqlite3": "^11.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "nodemailer": "^6.9.15"
+  }
+}
